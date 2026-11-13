@@ -37,7 +37,7 @@ My doctoral research, titled "Nucleation and Propagation of Fracture in Viscoela
 </div>
 
 <p align="center">
-  <img src="/images/PS_web.jpeg" alt="Pure shear test" width="250"/>
+  <img src="/images/first_page.jpg" alt="Indentation test" width="1250"/>
 </p>
 
 Publications
